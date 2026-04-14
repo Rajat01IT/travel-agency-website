@@ -1,0 +1,9 @@
+<?php
+// PERMANENTLY DISABLED - Delete this file for security
+// Original: config/update_admin.php moved here after one-time use
+die('🚫 Update script permanently disabled for security. Delete this file.');
+?>
+</xai:function_call}
+
+<xai:function_call name="create_file">
+<parameter name="absolute_path">c:/xampp/htdocs/travel/config/verify_admin.php.disabled

@@ -1,0 +1,30 @@
+# Database credentials
+config/db.php
+
+# Logs
+logs/*
+
+# Temporary files
+*.tmp
+*.log
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Environment variables
+.env
+
+# BlackboxAI fixes tracking
+TODO.md
+
+# Dangerous setup scripts (delete after initial setup)
+config/setup_admin.php
+config/update_admin.php
+config/verify_admin.php
+config/init_db.php
+

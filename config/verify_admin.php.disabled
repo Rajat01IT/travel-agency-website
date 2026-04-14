@@ -1,0 +1,6 @@
+<?php
+// PERMANENTLY DISABLED - Delete this file for security
+// Original: config/verify_admin.php moved here after one-time use
+die('🚫 Verify script permanently disabled for security. Delete this file.');
+?>
+

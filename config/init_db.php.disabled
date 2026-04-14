@@ -1,0 +1,9 @@
+<?php
+// PERMANENTLY DISABLED - Delete this file for security
+// Original: config/init_db.php moved here after database setup
+die('🚫 Database init script permanently disabled. Delete this file.');
+?>
+</xai:function_call >
+
+<xai:function_call name="edit_file">
+<parameter name="path">c:/xampp/htdocs/travel/TODO.md
